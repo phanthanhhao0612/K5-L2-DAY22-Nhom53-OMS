@@ -1,0 +1,26 @@
+image,issue,status,reason,reviewer
+d22_wa11.jpg,E_SEAT_LAYOUT prelabel: person seat S1 (ghế lái không có trên camera),fixed,Hông người nằm ở băng sau bên trái ảnh -> S3 theo seat map zoe_rear_v1,Đào Quang Tuấn
+d22_wa11.jpg,Prelabel thiếu person bên phải ảnh (người cúi về phía cửa),fixed,Thêm person S5 adult occluded; hai lượt gán độc lập cùng thấy (IoU 1.00),Đào Quang Tuấn
+d22_wa12.jpg,E_SCHEMA prelabel: person S3 thiếu belt,fixed,Người cúi gập trong bóng tối không thấy dây -> belt=unknown,Đào Quang Tuấn
+d22_wa12.jpg,Prelabel gán hộp carton S5 là person,fixed,Tăng sáng ảnh thấy hộp giấy -> đổi lớp thành item S5,Đào Quang Tuấn
+d22_wa13.jpg,Prelabel thiếu trẻ trong ghế nôi S3,fixed,Thêm person S3 age=child can_review=true; ghế nôi và túi S5 giữ lớp,Đào Quang Tuấn
+d22_wa13.jpg,Bất đồng box ghế nôi S3 giữa hai lượt (IoU 0.69),fixed,Lượt 2 bỏ mép tay cầm; reviewer đối chiếu ảnh và chốt mép trên y=340 theo phần nhìn thấy,Đào Quang Tuấn
+d22_wa13.jpg,Bất đồng box túi S5 giữa hai lượt (IoU 0.80),fixed,Lượt 2 cắt mất quai túi; chốt box gồm cả quai (y 312-521),Đào Quang Tuấn
+d22_wa14.jpg,R_DUP_SEAT prelabel: hai person gần trùng nhau trên S3,fixed,Ảnh chỉ có một người -> xóa box thừa,Đào Quang Tuấn
+d22_wa15.jpg,Prelabel ghi trẻ trong ghế S5 là adult,fixed,Người nhỏ ngồi ghế trẻ -> age=child can_review=true,Đào Quang Tuấn
+d22_wa15.jpg,Prelabel thiếu child_seat S5; lượt 1 để mép trên dính tựa đầu xe,fixed,Thêm child_seat S5; zoom mép trên chốt y=210 (IoU before/after 0.85),Đào Quang Tuấn
+d22_wa16.jpg,Prelabel gán túi xách S3 là person (belt fastened),fixed,Tăng sáng thấy túi có quai -> item S3,Đào Quang Tuấn
+d22_wa17.jpg,Prelabel thiếu trẻ trong ghế S3,fixed,Thêm person S3 age=child can_review=true,Đào Quang Tuấn
+d22_wa17.jpg,Bất đồng box ghế trẻ S5: lượt 2 lấy cả tựa đầu xe (mép trên 158),fixed,Zoom mép trên: ghế trẻ bắt đầu y=173; tựa đầu xe không thuộc ghế trẻ,Đào Quang Tuấn
+d22_wa18.jpg,Prelabel thiếu em bé trong ghế nôi S3,fixed,Thêm person S3 child can_review=true; mở box lên tới bàn chân (y=382),Đào Quang Tuấn
+d22_wa19.jpg,Prelabel gán ba lô S3 là person và S5 thiếu belt,fixed,Ba lô -> item S3; S5 thân trên rõ không có dây -> not_fastened,Đào Quang Tuấn
+d22_wa20.jpg,Prelabel thiếu trẻ trong ghế S5,fixed,Thêm person S5 child can_review=true; ghế nôi S3 trống giữ child_seat,Đào Quang Tuấn
+d22_wa05.jpg,Ảnh rất tối: lượt 1 chỉ vẽ phần chân/giày trẻ làm box ghế nôi (IoU 0.47 với bản cuối),fixed,Tăng tương phản cục bộ thấy vải ghế nôi kéo tới góc trái dưới -> child_seat S3 [10;367;383;640],Đào Quang Tuấn
+d22_wa05.jpg,Trẻ trong ghế nôi S3 không thấy đầu,confirmed,Chỉ thấy chân và giày -> không vẽ skeleton (OUT_OF_SCOPE); box person child vẫn giữ,Đào Quang Tuấn
+d22_wa09.jpg,Lượt 1 bỏ sót ghế nôi S3 trong vùng tối,fixed,Tăng tương phản thấy vải hoa và tay cầm ghế nôi -> thêm child_seat S3 occluded,Đào Quang Tuấn
+d22_wa09.jpg,R_SCOPE pose S5: đầu sát mép phải ảnh và tối; 0 điểm visible,confirmed,UNCERTAIN_SCOPE: giữ mốc đầu occluded (1; 3) và vai 7; không xóa box OMS,Đào Quang Tuấn
+d22_wa03.jpg,R_SCOPE pose S3: người cúi gập úp mặt; 5 điểm visible,confirmed,UNCERTAIN_SCOPE: mặt bị tóc và thân che; đầu chỉ ước lượng occluded,Đào Quang Tuấn
+d22_wa03.jpg,P_SIDE_SWAP (src/pose_box_check.py) cặp cổ tay 10/11 trên S3,ignored,Tay phải ảnh bắt chéo xuống góc trái; giữ ID theo chuỗi vai 6 - khuỷu 8 - cổ tay 10,Đào Quang Tuấn
+d22_wa08.jpg,Bất đồng pose trẻ S3 giữa hai lượt: lượt tự động đặt mũi/mắt visible khi tay che mặt,fixed,Đổi 1/2/3/5 sang occluded; cổ tay 11 đặt tại bàn tay che mặt,Đào Quang Tuấn
+d22_wa08.jpg,Pose adult S5: cổ chân 16/17 lượt 1 đặt trên đùi,fixed,Bàn chân ngoài khung -> outside; gối 14/15 occluded,Đào Quang Tuấn
+d22_wa01.jpg,Pose S3: cổ chân 16/17 ngoài khung và tai 4 bị tóc che,fixed,16/17 outside; 4/5 occluded,Đào Quang Tuấn
